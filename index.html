@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollToPlugin.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/DrawSVGPlugin.min.js"></script>
+
+    <script src="app.js" defer></script>
+    <title>Les Khazars</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="intro">
+        <div class="intro-frames"></div>
+        <div class="intro-voile"></div>
+        <div class="intro-texte">
+            <p class="narText">Avril 1952 - Leningrad</p>
+            <p class="narText">La situation des diverses religion au sein de l’URSS est complexe, dont le judaisme au alentour de 1950.</p>
+            <p class="narText">Radio Тёмная ночь (Dark is the night) : Une dépréssion d’air est présent dans la région pour les prochaines heures…</p>
+            <p class="narText">Dans une maison des année 50, en Russie.</p>
+            <p class="contexte">Le grand-père s’assoit sur un fauteuil tandis que Sacha rentre dans la pièce et s’approche pour l’écouter.</p>
+            <div class="dialogue">
+                <p class="replique">Sacha, le temps presse, il me reste pas beaucoup de temps, je dois te raconter une histoire.</p>
+                <p class="replique sachatrep">Grand père, qu’est-ce qu’il y a ?</p>
+                <p class="replique">Ne t’inquiète pas, tout ira bien.</p>
+                <p class="replique">Nous sommes différents des autres, tu le sais ça, mais pas pourquoi, laisse moi t’expliquer pourquoi nous le sommes.</p>
+            </div>
+
+            <div class="monologue">
+                <div class="monologue-piste">
+                    <p class="replique">Les khazars sont un peuple de nomade originaire des steppes pontique. Ils ont migré de la mer d’Aral, jusqu’au Nord du Caucase.
+                    Les khazars sont des descendants probable d’une horde faisant partie de la horde des Huns d’Attila.</p>
+                    <p class="replique">Les khazars bénéficiait d’une position stratégique sur de grande route commerciale reliant l’Orient à l’Occident, notamment sur l’un des itinéraires de la route de la Soie. Il contrôlaient un très large territoire, et une grande partie des biens rentrant d’Europe.</p>
+                    <p class="replique">Ils étaient l’une des plus grandes puissance d’Europe avec l’empire Byzantin, le califat Abbasside, d’ailleurs l’empire Franc en est son descendant.</p>
+                    <p class="replique">Vers l’année 500, ils se sont installé à l’entrée de l’Europe au alentour du 6ème siècle, et ont fondé d’importante ville comme Kiev.</p>
+                    <p class="replique">Les khazars bénéficiait d’une position stratégique sur de grande route commerciale reliant l’Orient à l’Occident, notamment sur l’un des itinéraires de la route de la Soie. Il contrôlaient un très large territoire, et une grande partie des biens rentrant d’Europe.</p>
+                    <p class="replique">Ils protégeaient des peuples plus faible, en leur faisant payer des tributs, une de taxe pour se faire proteger.</p>
+                    <p class="replique">En plus les Khazars proposaient des contrat de mercenaire pour utiliser une partie de leur puissante cavalerie.</p>
+                    <p class="replique">Cet position économique et militaire leur a permis de devenir un carrefour économique et civilisationnel dans la région.</p>
+                    <p class="replique">Ce n’est que 200 ans plus tard, vers 740, que leur empire opèra un choix  unique à travers l’histoire, leurs dirigeants ont décidé de changer a religion d’état, et pour ne pas dépendre d’une théocratie externe, ils ont choisis le judaïsme.</p>
+                    <p class="replique">Tu vois mon petit, on est comme eux, et nous sommes peut etre leur descendant.</p>
+                    <p class="replique">Les peuples des Steppes étant globalement peu pratiquant des religions, les conversion n’étant pas forcé, bien que la plus part se convertir au judaïsme</p>
+                    <p class="replique">Malheureusement pour eux, les missionnaire chrétien et musulman convertiront une partie de la population et les incursion rus’ meneront jusqu’à l’implosion de l’empire en 960.</p>
+               
+                    <!--<p class="replique"></p> -->
+                </div>
+            </div>
+        </div>
+
+        <button class="intro-stop">Stop dedouchka !</button>
+
+        <div class="bulle bulle--droite intro-bulle">
+            <p>Stop dedouchka !</p>
+            <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+        </div>
+        <div class="bulle bulle--droite intro-bulle">
+            <p>tu vas trop vite ! J'ai rien compris.</p>
+            <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+        </div>
+        <div class="character-wrapper gpacte1">
+            <img src="img/perso/gp_test.png" alt="image du grand père : Alexeï" class="character-img">
+        </div>
+        <div class="character-wrapper sachaacte1">
+            <img src="img/perso/sacha.png" alt="image du petit fils : Sacha" class="character-img">
+        </div>
+        <div class="bulle bulle--gauche gp1">
+            <p>Bon reprenons, je me suis emporté, je suis désolé mon petit Sacha</p>
+            <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+        </div>
+        <div class="bulle bulle--gauche gp2">
+            <p>De 500 à 960, l'empire khazar était l'un des empires, si ce n'est l'empire le plus puissant d'Europe. Ils bénéficiaient d'une cavalerie mobile et précise, typique des peuples turciques, et étaient placés sur un long morceau de la route de la soie, ils proposaient donc en échange d'or la protection des convois.</p>
+            <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+        </div>
+        <div class="bulle bulle--droite sacha1">
+            <p>Leurs territoire était grand comment ? Plus grand que le village ? Que la ville ? que le pays ?</p>
+            <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+        </div>
+        <div class="bulle bulle--gauche gp3">
+            <p> Laisse moi te le montrer sur la carte.</p>
+            <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+        </div>
+    </section>
+
+<!--
+
+  <section class="vertical-section">
+        <h1>INTRO</h1>
+    </section>
+
+    <section class="vertical-section">
+        <h1>Scroll Vertical 3</h1>
+    </section>
+-->
+    <div class="horizontal-wrapper">
+        <div class="horizontal-container">
+            <section class="panel">
+                <div class="acte2-frames">
+                    <div class="info-wrapper left">
+                        <aside class="info">
+                            <p class="info__title">Info</p>
+                            <p class="info__text">En 630, après l'éclatement du khaganat turc occidental, la Khazarie naît. Elle couvre environ 320 000 km².</p>
+                        </aside>
+                        <aside class="info">
+                            <p class="info__title">Info</p>
+                            <p class="info__text">Vers 680, la Khazarie atteint environ 750 000 km² : 24 fois la Belgique, 1,4 fois la France.</p>
+                        </aside>
+                        <aside class="info">
+                            <p class="info__title">Info</p>
+                            <p class="info__text">En 630, c’est 320 000 km². En 647, on passe à 466 000. En 674, on arrive 716 000. Et pour 682, c’est 750 000 km².</p>
+                        </aside>
+                        <aside class="info">
+                            <p class="info__title">Info</p>
+                            <p class="info__text"> Vers 665-670, la Grande Bulgarie s'effondre. Une partie des Bulgares part vers le Danube (681), une autre vers la Volga, où naîtra la Volga Bulgarie (+/- 44 000 km²).</p>
+                        </aside>
+                    </div>
+                    <div class="bulle bulle--gauche gp4">
+                        <p>Attention, « le plus puissant », c'est une façon de parler. Vers 850, le califat est dix fois plus grand qu'elle.</p>
+                        <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                    </div>
+                    <div class="info-wrapper right">
+                        <aside class="info">
+                            <p class="info__title">Info</p>
+                            <p class="info__text">De 718 à 961, la Khazarie est plus étendue que l'Empire byzantin (743 000 km² en 718, 638 000 vers 850).</p>
+                        </aside>
+                        <aside class="info">
+                            <p class="info__title">Info</p>
+                            <p class="info__text">Vers 850 : Khazarie a +/- 749 000 km², Byzance a +/- 638 000 et le califat a +/- 7 870 000.</p>
+                        </aside>
+                        <aside class="info">
+                            <p class="info__title">Info</p>
+                            <p class="info__text">Tributaires et voisins : Alains et peuples du Caucase du Nord, Goths, Magyars, Poliane, Severiane, Viatitchi. Début IXe siècle : les Kabars, des Khazars révoltés, rejoignent les Magyars.</p>
+                        </aside>
+                        <aside class="info">
+                            <p class="info__title">Info</p>
+                            <p class="info__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut et massa mi. Aliquam in hendrerit urna.</p>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+         </div>
+    </div>
+
+    <section class="vertical-section acte3">
+        <div class="acte3-frames">
+            <!-- Image du lac   -->
+            <div class="plan plan-lac">
+               <img class="frame frame--active" src="img/lac/01.png" alt="image de quelqu'un qui se fait suicidé">
+            </div>
+            
+            <div>
+                <div class="character-wrapper gpacte1">
+                    <img src="img/perso/gp_test.png" alt="image du grand père : Alexeï" class="character-img">
+                </div>
+                <div class="character-wrapper sachaacte1">
+                    <img src="img/perso/sacha.png" alt="image du petit fils : Sacha" class="character-img">
+                </div>
+                <div class="bulle bulle--gauche gp5">
+                    <p>D’ailleurs, il y a pas longtemps, mon ami Artamonov a été retrouver décédé chez lui. Je crois fortement que la répression du parti s’accentue et qu’ils l’ont tué pour faire taire l’histoire de nos ancêtres.</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+                <div class="bulle bulle--droite sacha2">
+                    <p>Pourquoi ils l’ont tués ?</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+                <div class="bulle bulle--gauche gp6">
+                    <p>C’était un historien et archéologue. Il était reconnu comme le père fondateur des études modernes sur les Khazars.</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+                <div class="bulle bulle--droite sacha3">
+                    <p>Mais tu parles aussi des khazars toi ?</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+                <div class="bulle bulle--gauche gp7">
+                    <p>(soupir) on a pas le temps d’en parler mon petit.</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+                <div class="bulle bulle--gauche gp8">
+                    <p>Je te raconte ce que l'école ne te racontera jamais, Sacha. Dans les livres, les Khazars, on ne les nomme plus.</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+                <div class="bulle bulle--droite sacha4">
+                    <p>Alors continue de me raconter leur histoire papy !</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+            </div>
+            <div class="horloge"></div>
+            <!-- son de l'horloge, qui tourne de plus en plus en vite puis toc toc -->
+            <!--<div></div>-->
+                <div class="bulle bulle--gauche gp9">
+                    <p>Sacha ! Va ta cacher dans l’armoire ! Vite !</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+            <!-- qlq qui cours puis que rentre dans une armoire -->
+
+            <div class="armoire"></div>
+                <div class="character-wrapper marchal">
+                    <img src="img/perso/Mar/mar_bras_croisé2.png" alt="image d'un commandant" class="character-img">
+                </div>
+                <div class="character-wrapper max">
+                    <img src="img/perso/max/max_face1.png" alt="image d'un commandant" class="character-img">
+                </div>
+                <div class="character-wrapper sachaacte3">
+                    <img src="img/perso/sacha.png" alt="image d'un commandant" class="character-img">
+                </div>
+                
+                <div class="bulle bulle--droite marchal1">
+                    <p>Mr Petrovitch, vous êtes en état d’arrestation pour propagande antisoviétique.</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+                <div class="bulle bulle--gauche gp10">
+                    <p>Propagande ? Je suis un vieil homme vous savez Capitaine, je parle tout seul le soir.</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+                <div class="bulle bulle--droite marchal2">
+                    <p>Vos voisins n’ont pas le même discours sur vous, vous parlez des peuples antisoviétiques qui sont interdit par le parti !</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+                <div class="bulle bulle--droite max1">
+                    <p>Capitaine Marchal, il y personne d’autre ici, revenons un autre jours fouillé et arrêtons le vieux maintenant.</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+                <div class="bulle bulle--droite marchal3">
+                    <p>Adreï, Mackaeïl, arrêté le et mettez le dans le camion.</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+                <div class="bulle bulle--droite max2">
+                    <p>Da capitaine !</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+                </div>
+                <!--On entends alor des bruit de pas qui s’éloigne, puis la porte d’entrée se ferme et claque.
+                 On entends alors le camion dehors démrarrer et partir dans la rue, de plus en plus faiblement, 
+                 jusqu’à ce que le son se coupe.-->
+
+                 <!--Un silence se fait entendre, et pendant quelques seconde l’enfant reste dans l’armoire. 
+                *Musique triste qui se lance*
+                *Sacha attends quelques seconde avant de sortir en courant et regardes les livres et carnet usée et la carte laissé sur le bureau.
+                *-->
+            <div class="salon"></div>
+
+            <div class="bulle bulle--droite sacha5">
+                    <p>Papy a dit que l’école ne me le raconterais jamais..</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+            </div>
+            <div class="bulle bulle--droite sacha6">
+                    <p>Alors je vais l’apprendre tout seul ! Et c’est moi qui le raconterais aux autres !</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+            </div>
+            <!--Plan serré sur le visage de Sacha, puis plan sur la carte avec des annotation sur la mer d’Aral,
+             le Caucase, la Volga, etc… On voit des mini fenêtre d’information apparaitre dans sa tête avant d rétrécir 
+             et de rentrer dans sa tete. Puis le tout s’éfface en fondu noir.-->
+            <div class="realisation"></div>
+            <div class="bulle bulle--droite sacha7">
+                    <p>Je vais prendre tous les livres avec moi…</p>
+                    <span class="bulle-croche"><img src="img/bulle-croche.svg" alt=""></span>
+            </div>
+            <!--Ecran noir-->
+        </div>
+    </section>
+</body>
+</html>

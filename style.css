@@ -1,0 +1,455 @@
+@font-face {
+    font-family: "PP Facet";
+    src: url("fonts/PPFacet-Black.otf") format("opentype");
+    font-weight: 900;
+}
+
+@font-face {
+    font-family: "PP Facet";
+    src: url("fonts/PPFacet-Regular.otf") format("opentype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "PP Facet";
+    src: url("fonts/PPFacet-RegularItalic.otf") format("opentype");
+    font-weight: 400;
+    font-style: italic;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    font-family: "PP Facet", system-ui, sans-serif;
+    background: #17140F;
+    color: #EDE1CC;
+}
+
+/* intro */
+
+.intro {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    perspective: 1000px;
+}
+
+.intro-frames {
+    position: absolute;
+    inset: 0;
+    filter:blur(4px);
+
+}
+
+
+.character-wrapper {
+    position: absolute;
+    transform-style: preserve-3d;
+}
+
+.character-wrapper .character-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 10px 10px rgba(0, 0, 0, 0.5));
+}
+
+.character-wrapper.gpacte1 {
+    position: absolute;
+    left: 15%;
+    bottom: -30px;
+    width: 600px;
+    opacity: 1;
+    visibility: hidden;
+}
+.character-wrapper.sachaacte1 {
+    visibility:hidden;
+    opacity: 1;
+    position: absolute;
+    right: 15%;
+    bottom: -180px;
+    width: 600px;
+
+}
+
+.frame {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+}
+
+.frame--active {
+    opacity: 1;
+}
+
+.intro-voile {
+    position: absolute;
+    inset: 0;
+    background: #17140F;
+    opacity: 0;
+}
+
+.intro-texte {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 0 12vw;
+    text-align: center;
+    color: #EDE1CC;
+    pointer-events: none;
+}
+
+.intro-texte > *,
+.dialogue > * {
+    grid-area: 1 / 1;
+}
+
+.dialogue{
+    display: grid;
+    place-items: center;
+}
+.monologue {
+    position: relative;
+    height: 30rem;
+    overflow: hidden;
+}
+
+.monologue-piste {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+.intro-question {
+    font-size: 4rem;
+    font-weight: 900;
+    line-height: 1.1;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.sachatrep{
+    color: #e63946;
+}
+
+.replique {
+    max-width: 45rem;
+    font-size: 1.75rem;
+    font-style: italic;
+    line-height: 1.4;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.intro-stop {
+    position: absolute;
+    left: 50%;
+    bottom: 8vh;
+    transform: translateX(-50%);
+    padding: 8px;
+    font-family: inherit;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 400;
+    color: #EDE1CC;
+    background: rgba(214, 48, 59, 0.9);
+    border: 1px solid rgba(237, 225, 204, 0.7);
+    border-radius: 3px;
+    backdrop-filter: blur(2px);
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: background 0.3s;
+}
+
+.intro-stop:hover {
+    background: rgba(214, 48, 59, 1);
+}
+
+/* bulles */
+
+.bulle {
+    position: relative;
+    width: fit-content;
+    max-width: 347px;
+    padding: 8px;
+    background: #EDE1CC;
+    border-radius: 8px;
+    backdrop-filter: blur(2px);
+    color: #17140F;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 400;
+    text-align: left;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 100;
+}
+
+.bulle-croche {
+    position: absolute;
+    bottom: -18.38px;
+    width: 40.532px;
+    height: 40.38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bulle-croche img {
+    display: block;
+    width: 16.79px;
+    height: 22.79px;
+}
+
+.bulle--droite .bulle-croche {
+    right: -18.53px;
+}
+
+.bulle--droite .bulle-croche img {
+    transform: rotate(-45.42deg) scaleY(-1) translateY(-2.4px);
+}
+
+.bulle--gauche .bulle-croche {
+    left: -19px;
+}
+
+.bulle--gauche .bulle-croche img {
+    transform: rotate(-134.58deg) translateY(-2.4px);
+}
+
+/* Bulle "Stop dedouchka !" de l'intro, à la place du bouton */
+.intro-bulle {
+    position: absolute;
+    left: 60%;
+    bottom: 44vh;
+}
+
+/* Sections */
+.vertical-section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 8vw;
+    text-align: center;
+    background: #EDE1CC;
+}
+.vertical-section h1 {
+    font-size: 5rem;
+    line-height: 1;
+}
+
+/* Slider Horizontal */
+
+.horizontal-wrapper {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+.horizontal-container {
+    display: flex;
+    height: 100%;
+    width: max-content;
+}
+.panel {
+    background: #EDE1CC;
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 6rem;
+    font-weight: 900;
+}
+.panel-media{
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+.panel.red {
+    background: #e63946;
+}
+.panel.green {
+    background: #2a9d8f;
+}
+.panel.blue {
+    background: #457b9d;
+}
+path.aplat { opacity: 0; }
+
+
+
+.gp1,
+.gp2,
+.gp3{
+    position: absolute;
+    left: 35%;
+    bottom: 64vh;
+    opacity: 0;
+}
+.gp4{
+    position: absolute;
+    left: 26%;
+    bottom: 80vh;
+    opacity: 0;
+    border: 1px solid #17140F;
+}
+.sacha1{
+    position: absolute;
+    left: 45%;
+    bottom: 48vh;
+}
+/* Bulle info pour documents historique*/
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px;
+  max-width: 280px;
+  box-sizing: border-box;
+  background: #081e67e6;
+  border: 1px solid #ede1cc;
+  border-radius: 3px;
+  backdrop-filter: blur(2px);
+  color: #ede1cc;
+  font-family: "PP Facet", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: normal;
+  word-break: break-word;
+  opacity: 0;
+  visibility: hidden;
+}
+.info p { margin: 0; }
+.info__title { font-weight: 100; font-style: italic; white-space: nowrap; }
+.info__text { font-weight: 400;  max-width: 100%; }
+
+.info-wrapper{
+    position: absolute;
+    top : 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap:0px;
+}
+.info-wrapper.left{
+    left: 32px;
+}
+.info-wrapper.right{
+    right: 32px;
+}
+
+.plan {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+}
+
+
+.acte3 {
+    position: relative;
+    overflow: hidden;
+    background: #17140F;
+}
+
+.acte3-frames {
+    position: absolute;
+    inset: 0;
+}
+
+
+
+.gp5,
+.gp6,
+.gp7,
+.gp8,
+.gp9,
+.gp10{
+    position: absolute;
+    left: 38%;
+    bottom: 60vh;
+}
+.sacha2,
+.sacha3,
+.sacha4,
+.sacha5,
+.sacha6,
+.sacha7 {
+    position: absolute;
+    right: 38%;
+    bottom: 44vh;
+}
+.marchal1,
+.marchal2,
+.marchal3{
+
+}
+.max1,
+.max2{
+
+}
+
+.narText{
+    opacity: 0;
+    color: white;
+    font-size: 60px;
+    font-family:  "PP Facet";
+    font-weight: 900;
+
+}
+.contexte{
+    opacity: 0;
+    font-size: 40px;
+    color: white;
+    font-family:  "PP Facet";
+    font-weight: 600;
+}
+
+.character-wrapper.marchal {
+    position: absolute;
+    left: 15%;
+    bottom: -250px;
+    width: 750px;
+    opacity: 1;
+    visibility:hidden;
+}
+.character-wrapper.max {
+    position: absolute;
+    left: 15%;
+    bottom: -150px;
+    width: 750px;
+    opacity: 1;
+    visibility:hidden;
+}
+.character-wrapper.sachaacte3 {
+    visibility:hidden;
+    opacity: 1;
+    position: absolute;
+    right: 15%;
+    bottom: -180px;
+    width: 600px;
+}
+
+
+
+.plan-lac{
+ visibility: visible;
+}
